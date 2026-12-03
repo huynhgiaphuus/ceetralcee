@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+runtime_tabs/
+profiles.json
+*.log
+# Bỏ comment dòng dưới nếu không muốn push file .exe nặng (mà up qua GitHub Releases):
+# bin/*.exe
